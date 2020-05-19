@@ -4,8 +4,9 @@ The command `make test` will run all tests for the entire repo, including the Py
 
 # How To Add Python Tests
 Python tests can be added into the `rakan/tests/` directory.
-Our tests make use of the unittest library and TestCase structure.
+Our tests make use of the [unittest library](https://docs.python.org/3/library/unittest.html) and TestCase structure.
 
+Below is a small example of how one might test the python wrapper scripts
 ```
 # ExamplePythonTest.py
 import unittest
