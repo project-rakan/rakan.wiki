@@ -7,7 +7,7 @@ Python tests can be added into the `rakan/tests/` directory.
 Our tests make use of the unittest library and TestCase structure.
 
 ```
-ExamplePythonTest.py
+# ExamplePythonTest.py
 import unittest
 
 # Basic example test case
