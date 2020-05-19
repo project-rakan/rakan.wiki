@@ -4,7 +4,7 @@ The current C++ modules use [Google's C++ Testing Framework](https://github.com/
 
 # Running the tests
 
-First, make sure Rakan builds successfully (guide here). Then, in the `cRakan/build` directory, run `./tst/rakan_tst`.
+First, make sure Rakan builds successfully ([build guide](https://github.com/project-rakan/rakan/wiki/Building-the-Backend)). Then, in the `cRakan/build` directory, run `./tst/rakan_tst`.
 
 # Testing output
 
