@@ -1,4 +1,5 @@
 # How to Test The Python Scripts
+[Build and load the docker container](https://github.com/project-rakan/rakan/wiki/Building-the-Backend)
 Once in the docker container, run the command `make build`
 The command `make test` will run all tests for the entire repo, including the Python scripts.
 
