@@ -1,14 +1,17 @@
+# Project Rakan
+
 If you're interested in documentation on deploying all components of this project, please see the [one-deployment documentation](https://github.com/project-rakan/one-deployment/wiki).
 
-How to obtain the source code. If your system uses multiple repositories or submodules, provide clear instructions for how to obtain all relevant sources.
+## Obtaining Source Code
+To obtain the source code, simply git clone our repo. To obtain the source code to build for both the front end and backend, please consult the (one-deployment documentation](https://github.com/project-rakan/one-deployment/wiki).
 
-The layout of your directory structure. What do the various directories (folders) contain, and where to find source files, tests, documentation, data files, etc.
+## Releases
+Always use the latest/stable builds are in `dev` branch. REST API endpoints will not change from `dev` releases without being documented.
 
-How to build the software. Provide clear instructions for how to use your project's build system to build all system components.
-
-How to test the software. Provide clear instructions for how to run the system's test cases. In some cases, the instructions may need to include information such as how to access data sources or how to interact with external systems. You may reference the user documentation (e.g., prerequisites) to avoid duplication.
-
-How to add new tests. Are there any naming conventions/patterns to follow when naming test files? Is there a particular test harness to use?
-
-How to build a release of the software. Describe any tasks that are not automated. For example, should a developer update a version number (in code and documentation) prior to invoking the build system? Are there any sanity checks a developer should perform after building a release?
+## Table of Contents
+- [Source code layout]() (todo)
+- [Building the backend](https://github.com/project-rakan/rakan/wiki/Building-the-Backend) 
+- Testing/Contributing Tests
+  - [C++](https://github.com/project-rakan/rakan/wiki/Testing-the-CPP-software)
+  - [Python](https://github.com/project-rakan/rakan/wiki/Testing-the-Python-Scripts)
 
