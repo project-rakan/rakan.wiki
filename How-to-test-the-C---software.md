@@ -42,3 +42,7 @@ Running Rakan test_suite:
 [==========] 9 tests from 2 test suites ran. (1 ms total)
 [  PASSED  ] 9 tests.
 ```
+
+# Accessing data sources/Interacting with external systems
+
+The C++ module should not interact with outside sources. As described in the API, this module should be completely shielded from external systems because it is wrapped by a Python engine. Thus, if you find the need to access external information, re-consider your implementation.
