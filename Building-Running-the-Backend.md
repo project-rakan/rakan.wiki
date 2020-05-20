@@ -13,7 +13,7 @@
 Backend is built using 3 simple steps. In short, the commands you want are:
 
 1. `docker build . -t rakan`
-2. `docker run --rm -it -v "/repo/directory:/home/project" -p "8000:8000" rakan`
+2. `docker run --rm -it -v "/repo/directory:/home/project" -p "8000:80" rakan`
 3. execute instructions in the container
 
 ### 1. Build the developer docker image
@@ -23,8 +23,8 @@ This will take a while.
 ### 2. Work in the developer docker image
 Once the build has completed, run:
 
-Windows: `docker run --rm -it -v "${PWD}:/home/project" -p "8000:8000" rakan`
-Macs: `docker run --rm -it -v "$PWD:/home/project" -p "8000:8000" rakan` (not sure about this, let me know if you run into issues)
+- Windows: `docker run --rm -it -v "${PWD}:/home/project" -p "8000:80" rakan`
+- Macs: `docker run --rm -it -v "$PWD:/home/project" -p "8000:80" rakan`
 
 Type in `ls` and verify that you see your files and the files `a.YOU ARE NOT MOUNTING YOUR DEVELOPMENT DRIVE.YOU ARE IN PRODUCTION MODE` and `z.YOU ARE NOT MOUNTING YOUR DEVELOPMENT DRIVE.YOU ARE IN PRODUCTION MODE` do NOT exist.
 
