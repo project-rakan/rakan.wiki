@@ -3,7 +3,7 @@
 If you're interested in documentation on deploying all components of this project, please see the [one-deployment documentation](https://github.com/project-rakan/one-deployment/wiki).
 
 ## Obtaining Source Code
-To obtain the source code, simply git clone our repo. To obtain the source code to build for both the front end and backend, please consult the (one-deployment documentation](https://github.com/project-rakan/one-deployment/wiki).
+To obtain the source code, simply git clone our repo. To obtain the source code to build for both the front end and backend, please consult the [one-deployment documentation](https://github.com/project-rakan/one-deployment/wiki).
 
 ## Releases
 Always use the latest/stable builds are in `dev` branch. REST API endpoints will not change from `dev` releases without being documented.
