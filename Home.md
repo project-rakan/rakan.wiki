@@ -11,7 +11,7 @@ In addition, the C++ source code requires the [googletest](https://github.com/go
 Always use the latest/stable builds are in `dev` branch. REST API endpoints will not change from `dev` releases without being documented.
 
 ## Table of Contents
-- [Source code layout]() (todo)
+- [Source code layout](https://github.com/project-rakan/rakan/wiki/Layout-of-Directory-Structure)
 - [Building/Running the backend](https://github.com/project-rakan/rakan/wiki/Building-Running-the-Backend) 
 - Testing/Contributing Tests
   - [C++](https://github.com/project-rakan/rakan/wiki/Testing-the-CPP-software)
