@@ -5,6 +5,8 @@ If you're interested in documentation on deploying all components of this projec
 ## Obtaining Source Code
 To obtain the source code, simply git clone our repo. To obtain the source code to build for both the front end and backend, please consult the [one-deployment documentation](https://github.com/project-rakan/one-deployment/wiki).
 
+In addition, the C++ source code requires the [googletest](https://github.com/google/googletest) submodule. To obtain this submodule, call `git add submodule https://github.com/google/googletest.git` inside `rakan/cRakan/lib`.
+
 ## Releases
 Always use the latest/stable builds are in `dev` branch. REST API endpoints will not change from `dev` releases without being documented.
 
