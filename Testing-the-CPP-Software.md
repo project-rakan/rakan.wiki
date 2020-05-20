@@ -1,6 +1,6 @@
 # Testing framework
 
-The current C++ modules use [Google's C++ Testing Framework](https://github.com/google/googletest). See [home](https://github.com/project-rakan/rakan/wiki) to obtain the googletest submodule.
+The current C++ modules use [Google's C++ Testing Framework](https://github.com/google/googletest) ([submodule guide](https://github.com/project-rakan/rakan/wiki)).
 
 # Running the tests
 
