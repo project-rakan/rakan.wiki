@@ -2,8 +2,10 @@
 
 ## For Production/Deployment
 
+**Please note, these commands currently do not work. Our Beta release code has been scrapped and we're redoing this.**
+
 1. `docker build . -t rakan`
-2. `docker run --rm -it -p "8000:80" rakan bash -c 'cd /home/project/bladecaller/ && python3.7 manage.py runserver 0.0.0.0:8000'`
+2. `docker run --rm -it -p "8000:80" rakan`
 3. Check the API is running in the browser at http://localhost:8000
 4. [Launch the frontend](https://github.com/project-rakan/xayah)
 
