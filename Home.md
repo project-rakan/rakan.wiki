@@ -10,7 +10,7 @@ Always use the latest/stable builds are in `dev` branch. REST API endpoints will
 
 ## Table of Contents
 - [Source code layout]() (todo)
-- [Building the backend](https://github.com/project-rakan/rakan/wiki/Building-the-Backend) 
+- [Building/Running the backend](https://github.com/project-rakan/rakan/wiki/Building-Running-the-Backend) 
 - Testing/Contributing Tests
   - [C++](https://github.com/project-rakan/rakan/wiki/Testing-the-CPP-software)
   - [Python](https://github.com/project-rakan/rakan/wiki/Testing-the-Python-Scripts)
