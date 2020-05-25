@@ -1,5 +1,9 @@
 # Building the Backend
 
+Before you do anything, make sure you have:
+1. Downloaded the docker app
+2. Got the docker daemon to run
+
 ## For Production/Deployment
 
 **Please note, these commands currently do not work. Our Beta release code has been scrapped and we're redoing this.**
